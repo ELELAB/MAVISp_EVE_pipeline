@@ -52,3 +52,14 @@ The folder *EVE_pipeline* contains all the required resources and documentation.
 ## Documentation
 For the specifics of Step 1 and Step 2, installation instructions, usage guidelines,
 licensing information we refer to files available in each specific folder.
+## License
+
+The multiple sequence alignment workflow in `EVE_MSA_generator/` and the scoring
+workflow in `EVE_pipeline/` are available under the MIT license. Their respective
+`LICENSE` files contain the applicable copyright notices.
+[MSA generator license](EVE_MSA_generator/LICENSE) · [Scoring workflow license](EVE_pipeline/LICENSE)
+
+The scoring workflow adapts the commands in the upstream EVE example scripts for
+use with Snakemake. It uses a separately installed copy of EVE, which is distributed
+under its own MIT license.
+[Upstream EVE examples](https://github.com/OATML-Markslab/EVE/tree/master/examples) · [Upstream EVE license](https://github.com/OATML-Markslab/EVE/blob/master/LICENSE)
